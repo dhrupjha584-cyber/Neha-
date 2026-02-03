@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nehaa Special Prank</title>
+    <style>
+        body {
+            background: #ffe6f2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            font-family: 'Comic Sans MS', cursive;
+            overflow: hidden;
+        }
+        h1 { color: #d63384; font-size: 3rem; }
+        .btn-container { position: relative; width: 300px; height: 100px; }
+        
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            cursor: pointer;
+            border-radius: 10px;
+            border: none;
+            position: absolute;
+            transition: 0.1s;
+        }
+
+        #yesBtn { background-color: #4CAF50; color: white; left: 0; }
+        
+        #noBtn { background-color: #f44336; color: white; right: 0; }
+    </style>
+</head>
+<body>
+
+    <h1>Nehaa, tu pagal hai kya?</h1>
+
+    <div class="btn-container">
+        <button id="yesBtn" onclick="alert('Hahaha! Mujhe pata tha! 😂')">HAAN</button>
+        
+        <button id="noBtn" onmouseover="moveButton()">NAHI</button>
+    </div>
+
+    <script>
+        function moveButton() {
+            const btn = document.getElementById('noBtn');
+            // Random position calculate karna
+            const x = Math.random() * (window.innerWidth - btn.offsetWidth);
+            const y = Math.random() * (window.innerHeight - btn.offsetHeight);
+            
+            btn.style.position = 'fixed';
+            btn.style.left = x + 'px';
+            btn.style.top = y + 'px';
+        }
+    </script>
+
+</body>
+</html>
